@@ -1,6 +1,6 @@
 # Photo3D — pacchetti
 
-Qui ci sono solo i pacchetti pronti di Photo3D. Il codice sorgente sta in un repo privato.
+Qui ci sono solo i pacchetti pronti di Photo3D. Il codice sorgente è su [enzococca/photo3d](https://github.com/enzococca/photo3d); la pagina per scaricare tutto è [Scarica Photo3D](https://enzococca.github.io/photo3d-guida/scarica.html).
 
 ## Android
 
